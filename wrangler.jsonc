@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "cf-containers-webtop",
+	"name": "webtop",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-06-19",
 	"containers": [
